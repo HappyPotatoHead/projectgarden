@@ -2,11 +2,11 @@
 id: Cross-Dataset Generalisation
 aliases: []
 tags:
-- deep-learning
-- cnn
-- data-augmentations
-- plantdoc
-- plantvillage
+    - deep-learning
+    - cnn
+    - data-augmentations
+    - plantdoc
+    - plantvillage
 created: 1 June 2026
 draft: false
 title: Stacking Data Augmentations - An Unorthodox Approach
@@ -19,7 +19,7 @@ Both PlantDoc and PlantVillage datasets are available on Kaggle:
 - [PlantDoc](https://www.kaggle.com/datasets/abdulhasibuddin/plant-doc-dataset)
 - [PlantVillage](https://www.kaggle.com/datasets/mohitsingh1804/plantvillage)
 
-# Data Augmentations?
+# data augmentations?
 
 > [!Definition] Data Augmentation
 > In case you don't know what data augmentation means
@@ -40,7 +40,7 @@ Nonetheless, storage sizes and computing power shouldn't be issue as cloud platf
 
 And as for why this wasn't the case for this project... well, you'll see
 
-# So, what happens when you stack data augmentations?
+# so, what happens when you stack data augmentations?
 
 As mentioned earlier, this project explores what happens when data augmentations is applied repeatedly, and how different augmentation factors affect model performance.
 
@@ -76,7 +76,7 @@ With that said, the factor determines the amount of times the "random" data augm
 
 The hypothesis is that at higher augmentation factors, such as $8 \times, 10 \times,$ and $12 \times$, may eventually reduce model performance because repeated transformations can distort the original plant morphology.
 
-# Results
+# results
 
 > I'll spare detailed explanation about training, but I will put the configurations in a callout block below
 
@@ -135,7 +135,7 @@ The Hybrid model exhibits a steady performance increase across augmentation leve
 
 > I am not ruling out the possibility that the run simply was _lucky_, but models with higher parameter counts are observed to be have performance in complex tasks
 
-# Conclusion and Takeaway
+# conclusion and takeaway
 
 This isn't exactly a slam dunk of a finding on cross-dataset generalisation because of the glaring failed seeding problem that I just couldn't fix and the dirty to clean dataset approach is just not applicable to real life.
 
@@ -143,10 +143,10 @@ However, it does teach us a couple of things:
 
 1. Data augmentations do have a positive effect in the performance of the model, especially when the dataset is dirty
 2. Static data augmentation, albeit discouraged, does have its place.
-   - I won't be doing it any time soon though
+    - I won't be doing it any time soon though
 3. The results become difficult to interpret at a fine-grained level when seeding is not implemented properly, since small differences between augmentation factors may be caused by randomness rather than the augmentation factor itself.
-   - **BUT**, I would still argue that it lets us see the **overall** trend present in the result.
-     - Nonetheless, multiple runs should have been made.
+    - **BUT**, I would still argue that it lets us see the **overall** trend present in the result.
+        - Nonetheless, multiple runs should have been made.
 
 All in all, this is a short experiment to study the effects of data augmentations and cross-dataset generalisation. Let me know what you think: [here](https://www.linkedin.com/in/jimmy-ding/) or [here](mailto:jimmydingjk@gmail.com)
 

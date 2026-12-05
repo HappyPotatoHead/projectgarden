@@ -2,11 +2,11 @@
 id: The Reappearance of Rachel Price
 aliases: []
 tags:
-- mystery
-- thriller
-- fiction
-- crime
-- murder mystery
+    - mystery
+    - thriller
+    - fiction
+    - crime
+    - murder mystery
 title: The Reappearance of Rachel Price
 ---
 
@@ -16,11 +16,11 @@ title: The Reappearance of Rachel Price
 
 **Date Read**: 3rd July 2026
 
-# ⭐ Rating
+# ⭐ rating
 
 🌕🌕🌕🌑🌑
 
-# 📖 Synopsis / Plot
+# 📖 synopsis / plot
 
 _Source: [The Reappearance of Rachel Price](https://www.goodreads.com/book/show/182484360-the-reappearance-of-rachel-price)_
 
@@ -34,7 +34,7 @@ Rachel has an unbelievable story about what happened to her. Unbelievable, becau
 
 From world-renowned author Holly Jackson comes a mind-blowing masterpiece about one girl’s search for the truth, and the terror in finding out who your family really is.
 
-# ✍️ Review
+# ✍️ review
 
 > Spoilers!
 > You have been warned.

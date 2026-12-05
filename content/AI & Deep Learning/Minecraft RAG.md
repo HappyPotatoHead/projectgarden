@@ -14,7 +14,7 @@ I didn't want to keep opening up my browser to look for minecraft information , 
 
 You can checkout the project [here](https://github.com/HappyPotatoHead/mcwiki)
 
-# Architecture and pipeline
+# architecture and pipeline
 
 ```mermaid
 flowchart TB
@@ -32,7 +32,7 @@ flowchart TB
     wiki_api --> processing --> chunking --> embedding --> chromadb --> retrieval --> reranking --> llm --> answer
 ```
 
-## Wiki API, Text Processing, and Chunking
+## wiki api, text processing, and chunking
 
 > This part is primarily picking pages from the wiki page and applying `re` to them, which I wouldn't get into detail for this project. BUT, what I would get into detail is how each page has their information extracted.
 
@@ -94,7 +94,7 @@ Within each page, there are two primary processes at work:
 2. Chunking the body texts
 3. Packing of paragraphs
 
-### The splitting of sections
+### the splitting of sections
 
 A stack is used here to keep track of where we are in the hierarchy.
 
@@ -149,7 +149,7 @@ flowchart TB
     first --> second
 ```
 
-### Chunking body texts
+### chunking body texts
 
 What is achieved here is breaking down the body of texts into chunks.
 
@@ -203,7 +203,7 @@ paragraph D
 paragraph E
 ```
 
-### Packing paragraphs
+### packing paragraphs
 
 Yeah this is what it looks like
 
@@ -221,7 +221,7 @@ Yeah this is what it looks like
 
 The separate embed_text is made for context for the subsequent embedding model
 
-## Embedder
+## embedder
 
 The model used here is `Qwen/Qwen3-Embedding-0.6B`. Since, it's a local application and it's in its early stages, I decided to go with a small, but effective model first. Also, the limited HuggingFace inference credits was a major obstacle. The major limitation
 
@@ -246,7 +246,7 @@ return self._get_model().encode(
 )
 ```
 
-## Chromadb
+## chromadb
 
 > I was looking for vector databases to replace my approach of saving into memory, so I came across chromadb
 
@@ -263,7 +263,7 @@ result = collection.query(
 )
 ```
 
-## Retrieving and Reranking
+## retrieving and reranking
 
 The model used here is `cross-encoder/ettin-reranker-400m-v1`. It's built on the ModernBERT backbone and it supports 7,999 tokens, meaning it's good for long-form documents, just like the minecraft wiki
 
@@ -341,7 +341,7 @@ The `top_n` is implemented to cast a wide net; it's cheaper and lets us gather m
 
 Of course, it is not perfect, but it gets you started.
 
-## Answer Generation
+## answer generation
 
 The model of choice here is `llama3.1:8b`. Since the model is an older, small, local, lightweight model, the output of the model might not be as robust compared to other larger, more modern models, local or not. But, this is also helpful in another way, which is clarifying the output of the model. In larger, more moden models, the output, accurate or not, may be attributed to its much larger knowledge base, not the pulled wiki.
 
@@ -367,7 +367,7 @@ def _generate_prompt(self, query: str, context: str) -> str:
         """
 ```
 
-# Example Queries and Results
+# example queries and results
 
 Putting it all together with a cli library, `typer`, I am able to call and use the application. Here are some examples,
 
@@ -499,42 +499,42 @@ rerank=6.002
       https://minecraft.wiki/wiki/Spider
 ```
 
-# Evaluation
+# evaluation
 
 > This requires more weeks of concentrated work
 > The current evaluation is put together with duct tape, so not exactly the best content at the moment
 
-# Limitations
+# limitations
 
 While the application can retrieve relevant Minecraft Wiki content and generate answers locally, there are several limitations.
 
-## Retrieval Quality
+## retrieval quality
 
 The application relies on embedding similarity to retrieve candidate chunks. However, semantic similarity does not necessarily mean that a chunk contains the information needed to answer a question. Relevant pages may also contain chunks that are unrelated to the query, while useful information may not make it into the initial candidate set at all.
 
 CrossEncoder reranking helps refine the ordering of retrieved candidates, but it cannot recover relevant information that was never retrieved in the first place.
 
-## Chunking Strategy
+## chunking strategy
 
 The current chunking strategy uses a configured maximum chunk size and conditional overlap to preserve context across chunk boundaries. However, a fixed chunk size may not suit every type of Wiki content. Some explanations can be understood within a short chunk, while others depend on surrounding paragraphs or longer sequences of instructions.
 
 The overlap threshold is also heuristic rather than empirically optimised. Different chunk sizes and overlap strategies may produce different retrieval results.
 
-## Evaluation Scope
+## evaluation scope
 
 The retrieval evaluation uses a benchmark of 100 queries with manually defined relevant page titles. Although metrics such as Hit@K, Recall@K and Mean Reciprocal Rank (MRR) provide useful insights into retrieval performance, the benchmark is limited to its selected questions and relevance labels.
 
 Furthermore, retrieval metrics alone do not establish whether the generated answers are accurate, complete or grounded in the retrieved content. A separate evaluation of answer quality would be needed to assess these aspects.
 
-## Local Language Model
+## local language model
 
 The application uses a locally hosted language model to generate answers from retrieved content. Its responses may still contain inaccuracies, omit relevant details or introduce information that is not supported by the retrieved passages. Providing context through retrieval can help ground generation, but does not guarantee factual correctness.
 
-# Future Improvements
+# future improvements
 
 Potential improvements include experimenting with chunk sizes and overlap thresholds, comparing alternative embedding models and rerankers, expanding the evaluation benchmark, and introducing answer-level evaluation to measure factual accuracy and grounding.
 
-# Running the Project
+# running the project
 
 The source code and detailed setup instructions are available on GitHub.
 

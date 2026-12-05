@@ -2,15 +2,15 @@
 id: Binary Search
 aliases: []
 tags:
-- binary search
-- array
-- leetcode
+    - binary search
+    - array
+    - leetcode
 created: 19 July 2026
 draft: false
 title: Binary Search
 ---
 
-# Keywords and Patterns
+# keywords and patterns
 
 It is an extension of [[Two Pointers]], except that the input array has to be in a sorted manner (but not always the case!)
 
@@ -31,7 +31,7 @@ while left <= right:
          right = middle -1
 ```
 
-## Narrowing Search Space
+## narrowing search space
 
 But, we can tweak this to serve one other purpose - the reduction of search space for other purposes
 
@@ -49,7 +49,7 @@ while left <= right:
 
 As the loop executes, iteration after iteration, the search space will become smaller. This is especially useful in 2D matrices
 
-## Binary Search on Answer Space
+## binary search on answer space
 
 One other mind-boggling form of binary search is _binary search on answer space_.
 
@@ -93,7 +93,7 @@ There also exists a pattern within the logic block (_generally the for loop_):
     - _Are the remainders essentially garbage?_
     - `//` is generally used
 
-# Problems
+# problems
 
 - [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/description/)
 - [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/description/)

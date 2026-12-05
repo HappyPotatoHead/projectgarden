@@ -2,14 +2,14 @@
 id: The Fox Wife
 aliases: []
 tags:
-- #fantasy
-- history-fiction
-- fiction
-- mystery
-- mythology
-- historical
-- magical-realism
-- china
+    -  #fantasy
+    - history-fiction
+    - fiction
+    - mystery
+    - mythology
+    - historical
+    - magical-realism
+    - china
 draft: false
 title: The Fox Wife
 ---
@@ -20,11 +20,11 @@ title: The Fox Wife
 
 **Date Read**: 9th February 2025
 
-# ⭐ Rating
+# ⭐ rating
 
 🌕🌕🌕🌖🌑
 
-# 📖 Synopsis / Plot
+# 📖 synopsis / plot
 
 _Source: [The Fox Wife](https://www.goodreads.com/book/show/127278666-the-fox-wife)_
 
@@ -37,7 +37,7 @@ Meanwhile, a family who owns a famous Chinese medicine shop can cure ailments, b
 
 Snow is a creature of many secrets, but most of all she's a mother seeking vengeance for her lost child. Hunting a murderer, she will follow the trail from northern China to Japan, while Bao follows doggedly behind. Navigating the myths and misconceptions of fox spirits, both Snow and Bao will encounter old friends and new foes, even as more deaths occur.
 
-# ❝ Quotes ❞
+# ❝ quotes ❞
 
 > [!QUOTE] Kuro
 > Snow, let's begin anew. Will you walk the thousand-year journey with me?
@@ -50,4 +50,3 @@ Snow is a creature of many secrets, but most of all she's a mother seeking venge
 
 > [!QUOTE] Bao
 > Hope, of course, is the most painful thing in the universe. clinging to a thin strand is the most agonizing way to live. I know this too well. No wonder my heart was racing.
-

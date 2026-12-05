@@ -69,6 +69,7 @@
 }
 
 @media #{$desktop} {
+
     .explorer,
     .page-footer,
     .toc {
@@ -82,6 +83,7 @@
 
     .explorer.collapsed {
         padding-bottom: 1rem;
+        background-color: var(--light);
     }
 
     .explorer-content,
@@ -225,6 +227,7 @@
     }
 
     @media #{$desktop} {
+
         .left.sidebar .explorer,
         .toc {
             border: 0.5px solid #cecdc333;
@@ -242,6 +245,7 @@
 
 :root[saved-theme="light"] {
     @media #{$desktop} {
+
         .left.sidebar .explorer,
         .toc {
             box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
@@ -291,7 +295,7 @@ a.internal:hover {
     margin-top: 3rem;
 }
 
-.page-footer > * {
+.page-footer>* {
     min-width: 0;
 }
 
@@ -423,11 +427,9 @@ body[data-slug=""] .right.sidebar {
 body {
     background-image:
         linear-gradient(color-mix(in srgb, var(--lightgray) 45%, transparent) 1px, transparent 1px),
-        linear-gradient(
-            90deg,
+        linear-gradient(90deg,
             color-mix(in srgb, var(--lightgray) 45%, transparent) 1px,
-            transparent 1px
-        );
+            transparent 1px);
     background-size: 24px 24px;
     background-position: center;
 }
@@ -439,11 +441,11 @@ body {
     margin: 0;
     padding: 0;
 
-    & > ul {
+    &>ul {
         display: contents;
     }
 
-    & > ul > li {
+    &>ul>li {
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -477,7 +479,7 @@ body {
         grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
         gap: 1.5rem;
 
-        & > ul > li {
+        &>ul>li {
             padding: 1rem;
 
             img {
@@ -491,7 +493,7 @@ body {
     margin: 1.5rem 0;
     padding: 0;
 
-    & > ul {
+    &>ul {
         display: flex;
         flex-wrap: wrap;
         gap: 1rem;
@@ -501,7 +503,7 @@ body {
         width: 100%;
     }
 
-    & > ul > li {
+    &>ul>li {
         flex: 1 1 250px;
         max-width: 100%;
         display: flex;
@@ -516,7 +518,7 @@ body {
 
         img,
         span.image-embed,
-        .internal-link > img {
+        .internal-link>img {
             width: 100%;
             aspect-ratio: 16 / 9;
             object-fit: cover;

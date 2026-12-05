@@ -48,6 +48,11 @@ configuration:
     contentIndex:
         enableSiteMap: true
         enableRSS: true
+    fonts:
+        h1: '"Bricolage Grotesque"'
+        h2: '"DM Sans"'
+        body: '"DM Sans"'
+        code: '"JetBrains Mono"'
 plugins:
     - source: github:quartz-community/created-modified-date
       enabled: true
@@ -110,13 +115,6 @@ plugins:
     - source: github:quartz-community/roam
       enabled: false
       order: 92
-    - source: github:quartz-community/fonts
-      enabled: true
-      options:
-          h1: '"Bricolage Grotesque"'
-          h2: '"DM Sans"'
-          body: '"DM Sans"'
-          code: '"JetBrains Mono"'
     - source: github:quartz-community/explicit-publish
       enabled: false
     - source: github:quartz-community/unlisted-pages
@@ -262,13 +260,13 @@ plugins:
           position: beforeBody
           priority: 15
           display: all
-    - source:
-          name: quartz-themes
-          repo: github:saberzero1/quartz-themes
-          subdir: plugin
-      enabled: false
-      options:
-          theme: default
+    # - source:
+    #     name: quartz-themes
+    #     repo: github:saberzero1/quartz-themes
+    #     subdir: plugin
+    #   enabled: false
+    #   options:
+    #     theme: default
     - source: github:quartz-community/obsidian-plugin-excalidraw
       enabled: true
       options:

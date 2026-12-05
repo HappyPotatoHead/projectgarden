@@ -2,15 +2,15 @@
 id: Two Pointers
 aliases: []
 tags:
-- arrays
-- two pointers
-- leetcode
+    - arrays
+    - two pointers
+    - leetcode
 created: 19 July 2026
 draft: false
 title: Two Pointers
 ---
 
-# Keywords and Patterns
+# keywords and patterns
 
 Whenever you have to keep track of two things at once, this is probably the _go-to_. Of course there are _n-pointers_ problems, but in principle, most of them are the same.
 
@@ -38,9 +38,9 @@ while left < right:
 
 > The condition to move the pointers is the tricky part
 
-# Examples
+# examples
 
-## Valid Palindrome
+## valid palindrome
 
 Problem here: [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
 
@@ -72,7 +72,7 @@ Problem here: [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/
 
 This is a relatively short but important topic, so make sure this is understood well.
 
-# Problems
+# problems
 
 - [Container With Most Water](https://leetcode.com/problems/container-with-most-water/description/)
 - [3Sum](https://leetcode.com/problems/3sum/description)

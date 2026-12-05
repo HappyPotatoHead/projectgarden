@@ -16,11 +16,11 @@ title: What you are looking for is in the library
 
 **Date Read**: 6th January 2026
 
-# ⭐ Rating
+# ⭐ rating
 
 🌕🌕🌕🌕🌑
 
-# 📖 Synopsis / Plot
+# 📖 synopsis / plot
 
 _Source:_ [What you are looking for is in the library](https://www.goodreads.com/book/show/91274427-what-you-are-looking-for-is-in-the-library)
 
@@ -31,13 +31,13 @@ For anyone who walks through her door, Komachi can sense exactly what they're lo
 
 Each visitor comes to her library from a different juncture in their careers and dreams, from the restless sales attendant who feels stuck at ther job to the struggling working mother who longs to be a magazine editor. The conversation that they have with Sayuri Komachi - and the surprise book she lends each of them - will have life-altering consequences.
 
-# ✍️ Review
+# ✍️ review
 
 I absolutely enjoyed the book. It's exactly what I'm looking for; the kind of book that explores real-world lessons and problems in a charming yet relatable way. It's easy to read and understand, yet it packs a punch that most people can relate to.
 
 The book has only 5 chapters; each talking about a patron in different stages of their lives. Each chapter, so distinct to one another, can be a standalone short story, albeit there are recurring characters. I think to review this book, I can only do it justice by reviewing it chapter by chapter.
 
-## Chapter 1 - Taking Your Own Pace
+## chapter 1 - taking your own pace
 
 This chapter follows Tomoka, a 21-year-old woman, working as a sales assistant, albeit not very good at it. This chapter strikes to me as a young person struggling to find meaning in her life. While being young, she watched her friends or her peers doing things that society finds _meaningful_ or _successful_, in contrast to a _sales assistant_ role. To Tomoka or to anyone of the same age, this perception made her feel _small_ and as if she's wasting her time away.
 
@@ -63,7 +63,7 @@ The book told a tale of two rats who were struggling to carry a giant egg back h
 >
 > _Because I never know when I might find my own giant egg._
 
-## Chapter 2 - False Dilemma
+## chapter 2 - false dilemma
 
 We're often presented with choices and consequences that reflects the _false dilemma_ fallacy heavily [^6]; it's either this or that; it's either you pursue the safe career or risk living on the streets. Although there is some truth to this, but it's been filled with so much distortion that it forces individuals to completely abandon their passions just because they're not profitable. Society tends to gaslight young people even further by shifting the blame onto them, despite being the very perpetrator that forced this agenda down their throats.
 
@@ -96,7 +96,7 @@ There are real world studies that mirror this:
 2. https://positiveorgs.bus.umich.edu/wp-content/uploads/Crafting-a-Job_Revisioning-Employees.pdf
 3. https://pubmed.ncbi.nlm.nih.gov/14561128/
 
-## Chapter 3 - Ride The Wave
+## chapter 3 - ride the wave
 
 This chapter follows Natsumi, a 40-year-old magazine editor, as she struggled to cope with the life-changing event of having a child. She was the ultimate corporate girl, always coming up with novel ideas and working overtime to deliver the best written features. While on her maternity leave, which she voluntarily cut short, she was still grinding churning out novelties and exciting features for the magazine. Yet, on return, she was immediately replaced by a younger, unattached woman. Natsumi herself was delegated to the _Information Resources_ department, a slow-paced environment that the company thought would be good for her.
 
@@ -121,7 +121,7 @@ think of upset plans or schedules as personal failure or bad <br>
 luck. If you can do that, then you can change, in your own <br>
 self and in your life overall. <br>_
 
-## Chapter 4 - Finding Our Shell
+## chapter 4 - finding our shell
 
 _What if we decided to pursue our passion and fail?_
 
@@ -145,7 +145,7 @@ The chapter also conveys a message of acceptance; accept that time was lost and 
 
 Overall, I find this chapter the weakest, since it's retelling the same lessons and it doesn't exactly solve the external issues. Changing one's mindset is important, but it can only go so far.
 
-## Chapter 5 - Lost Time
+## chapter 5 - lost time
 
 A while back I read _[[Man's Search for Meaning]]_[^8] by Viktor Frankl. In the book, the author recounted how often it is for retired individuals to feel lost in their lives. They tied their purpose to their work and without it, they succumb to depression. Quoting [[Man's Search for Meaning]], the meaning of one's life can be tied to one's work, love, or courage. It's important to find a balance between these three to live a fulfilling life.
 
@@ -171,7 +171,7 @@ that may have become my stumbling block. Now I know the
 importance of the heart being moved, I have a list of things I
 want to try._
 
-## Overall
+## overall
 
 In all of the chapters, the authors tried to convey that changes can only begin by the person himself. Out of all the things that have to be changed, our mindset and perspectives have to change first.
 

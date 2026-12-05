@@ -2,15 +2,15 @@
 id: Stack
 aliases: []
 tags:
-- stack
-- monotonic stack
-- leetcode
+    - stack
+    - monotonic stack
+    - leetcode
 created: 19 July 2026
 draft: false
 title: Stack
 ---
 
-# Keywords and Patterns
+# keywords and patterns
 
 Usually things related to immediate paring ([valid parentheses](https://leetcode.com/problems/valid-parentheses/description/), [reverse polish notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/description/)); these are relatively simple as all you do is append or remove immediately at relatively simple conditions (comparing with existing mapping or from within the stack itself).
 
@@ -37,9 +37,9 @@ return result
 
 ```
 
-# Examples
+# examples
 
-## Daily Temperatures
+## daily temperatures
 
 Problem here: [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/description/)
 
@@ -59,7 +59,7 @@ Problem here: [Daily Temperatures](https://leetcode.com/problems/daily-temperatu
 > return result
 > ```
 
-# Problems
+# problems
 
 - [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/description/)
 - [Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/description/)

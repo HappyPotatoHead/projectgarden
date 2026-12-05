@@ -11,7 +11,7 @@ draft: false
 title: Ricing Linux
 ---
 
-# Fedora KDE
+# fedora kde
 
 I'm actually driving Fedora KDE on my main desktop now! It's not as _riceable_ as _hyprland_, but I still manage it to make customise it to my liking.
 
@@ -21,13 +21,13 @@ I've also updated the [dotfiles](https://github.com/HappyPotatoHead/dotfiles) us
 
 ![[fedora_nvim.png|this took me forever]]
 
-# Hyprland
+# hyprland
 
-## Current Rice
+## current rice
 
 > Update soon! But, it's so much more cohesive now!
 
-## First Rice
+## first rice
 
 > I am also really bad at designing
 
@@ -39,7 +39,7 @@ I've also updated the [dotfiles](https://github.com/HappyPotatoHead/dotfiles) us
 
 ![[chasing_clout.png|im more comfortable now - 1st July 2026]]
 
-### How it's made
+### how it's made
 
 - Distro: i use arch btw
 - WM: [hyprland](https://hypr.land/)
@@ -49,20 +49,20 @@ I've also updated the [dotfiles](https://github.com/HappyPotatoHead/dotfiles) us
 
 # i3WM
 
-## First Rice
+## first rice
 
 ![[fern.png]]
 ![[fern_rice.png]]
 
 Looking at this hurt hurt my eyes.
 
-## Second Rice
+## second rice
 
 ![[fern_two.png]] ^89dd04
 
 ![[fern_neo.png]]
 
-# How it's made
+# how it's made
 
 - Distro: Linux Mint
 - WM: i3wm

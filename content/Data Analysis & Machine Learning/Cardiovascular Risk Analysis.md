@@ -2,8 +2,8 @@
 id: Cardiovascular Risk Analysis
 aliases: []
 tags:
-- data_science
-- machine_learning
+    - data_science
+    - machine_learning
 created: 10 May 2025
 draft: false
 title: Cardiovascular Risk Analysis
@@ -15,7 +15,7 @@ This project aimed to analyse patient data to identify key risk factors for card
 
 Cardiovascular diseases are one of the most significant health challenges worldwide, contributing to millions of death each year. Early detection and accurate prediction of cardiovascular risk in an individual can save that individual from costs of treatment, pain, and stress, leading to an overall healthier and happier life. %%
 
-# Data Source
+# data source
 
 The dataset includes lifestyle factors, health metrics, and demographic profile.
 
@@ -42,7 +42,7 @@ LIMIT 10
 
 %%
 
-# Exploratory Data Analysis
+# exploratory data analysis
 
 > [!WARNING]
 > I don't have much information over the dataset other than the data, so most of the analysis are speculations.
@@ -106,13 +106,13 @@ Relevant features:
 
 > Height and weight are combined to calculate BMI, as individually they don’t provide much meaningful information.
 
-## Univariate Analysis
+## univariate analysis
 
-### Cardiovascular Risk
+### cardiovascular risk
 
 ![[cardiovascular_risk.jpg]]
 
-### Age, Weight, and Height
+### age, weight, and height
 
 ![[age_bmi_histogram.jpg]]
 
@@ -120,7 +120,7 @@ The age distribution is right-skewed, indicating that the demographic of the dat
 
 Finally, the BMI histogram denotes a multimodal distribution, as shown by the presence of multiple peaks. There are peaks between 15 and 20, between 25 and 30, and between 30 and 40, suggesting several underlying subpopulations or distinct clusters with different BMI ranges.
 
-### Lifestyle and Demographic
+### lifestyle and demographic
 
 ![[lifestyle_demographic.jpg]]
 
@@ -134,9 +134,9 @@ In terms of performance, the large gap between the levels of consumption may int
 
 The majority of the sample reported engaging in little to no regular physical activity, a a factor known to elevate cardiovascular risk [^5].
 
-## Bivariate Analysis
+## bivariate analysis
 
-### Age and Cardiovascular Risk Levels
+### age and cardiovascular risk levels
 
 ![[age_cardiovascular.jpg]]
 
@@ -144,19 +144,19 @@ The boxplot for the low-risk category indicates that most individuals are relati
 
 In contrast, the medium-risk category exhibits a wider age distribution, with the median age slightly higher than that of the low-risk group. The presence of several outliers, along with the broader spread, suggests greater diversity in age among individuals in this category.
 
-### BMI and Cardiovascular Risk
+### bmi and cardiovascular risk
 
 ![[bmi_cardiovascular_risk.jpg]]
 
 The scatter graph reveals a positive correlation between BMI and cardiovascular risk. Individuals with lower BMI tend to exhibit lower risk levels for cardiovascular diseases, whereas those with higher BMI appear to face elevated risk.
 
-### Gender and Cardiovascular Risk
+### gender and cardiovascular risk
 
 ![[gender_cardiovascular.jpg]]
 
 The graph indicates that the distribution of cardiovascular risk between the two genders is relatively even. Both females and males show the highest count in the high-risk category, with each reaching 500, suggesting that high cardiovascular risk is prevalent across both genders. However, the number of individuals in the medium-risk category is higher among males compared to females. Additionally, fewer males fall into the low-risk category than females.
 
-### Lifestyle and Cardiovascular Risk
+### lifestyle and cardiovascular risk
 
 ![[lifetstyle_cardiovascular.jpg]]
 
@@ -168,7 +168,7 @@ Individuals who do not engage in regular physical activity are more likely to fa
 
 A large proportion of individuals who admit to regularly consuming junk food also fall into the high-risk category [^7]. Finally, individuals believe they lack personal discipline are more likely to be categorised as a high-risk compared to those who consider themselves disciplined.
 
-# Data Cleaning and Pre-processing
+# data cleaning and pre-processing
 
 > There are much better ways to handle skewed data - logging, Yeoh-Johnson, etc.
 
@@ -184,9 +184,9 @@ Among the selected features, six contain nominal data and three contain ordinal 
 
 For the ordinal features - alcohol consumption, television viewing, and snack frequency - `OrdinalEncoder` will be used to preserve their inherit order. Additionally, for improved model performance and interpretability, cardiovascular risk will also be encoded using `OrdinalEncoder`.
 
-# Methodology
+# methodology
 
-## Model Training
+## model training
 
 This is a supervised, offline, multi-class classification problem.
 
@@ -194,7 +194,7 @@ The models selected for evaluation are K-Nearest Neighbours, Extended Logistic R
 
 K-Fold Cross Validation is employed, implemented manually through `StratifiedKFold`. This approach provides greater control over data splits and facilitates the measurement of specific performance metrics across consistent stratified folds, preserving the distribution of target classes in each fold.
 
-### K-Nearest Neighbours
+### k-nearest neighbours
 
 K-NN performs well with relatively small datasets, such as the one used here with only 1, 900 rows. As a non-parametric algorithm, K-NN makes no assumptions about the underlying data distribution, making it versatile across various data types and distributions.
 
@@ -209,7 +209,7 @@ To determine proximity, distance metrics are applied. The three most common ones
 - Manhattan distance
 - Minkowski distance
 
-#### Training the Model
+#### training the model
 
 K-fold cross validation result with default parameters:
 
@@ -229,7 +229,7 @@ Metrics after training on the entire training set:
 | Recall    | 0.9961 |
 | F1        | 0.9961 |
 
-#### Evaluation of Training Result
+#### evaluation of training result
 
 Classification report
 
@@ -250,11 +250,11 @@ The learning curve illustrates that the training score begins at a high level an
 
 The narrowing gap between training and validation scores with increased data highlights improved model generalisation. As the model encounters more diverse samples, its ability to generalise beyond the training set strengthens, reducing overfitting and enhancing predictive reliability.
 
-### Logistic Regression
+### logistic regression
 
 In the One-vs-Rest (OvR) approach, three separate binary logistic regression models are trained, each acting as a detector for a specific cardiovascular risk class: low risk, medium risk, and high risk. During classification, each model outputs a confidence score for its respective class, and the individual is assigned to the class with the highest predicted score among the three.
 
-#### Training the Model
+#### training the model
 
 K-fold cross validation result with default parameters:
 
@@ -274,7 +274,7 @@ Metrics after training on the entire training set:
 | Recall    | 0.9923 |
 | F1        | 0.9923 |
 
-#### Evaluation of Training Result
+#### evaluation of training result
 
 Classification report
 
@@ -297,11 +297,11 @@ Similar to the learning curve observed in the KNN model, this model initially ex
 The model's performance on the validation set fluctuates more when examples are small as denoted by the wider green shaded area. The variance fluctuates the most between 400 and 800 training samples; however, the uncertainty does reduce as more training data is added, indicating that the model is becoming more stable at generalizing
 %%
 
-### Random Forest
+### random forest
 
 Random forest is valuable for feature selection, as it ranks the relative importance of each input variable. This helps determine the features with the greatest impact on the prediction, making it useful for data analysis and model interpretation.
 
-#### Training the Model
+#### training the model
 
 K-fold cross validation result with default parameters:
 
@@ -323,7 +323,7 @@ Metrics after training on the entire training set:
 
 Although the K-Fold Cross Validation and overall training metrics appear _perfect_, this may be a sign that the model has overfitted; the model might have learnt noise or peculiarities in the data rather than generalisable patterns.
 
-#### Evaluation of Training Result
+#### evaluation of training result
 
 | Class        | Precision | Recall | F1-Score | Support |
 | ------------ | --------- | ------ | -------- | ------- |
@@ -342,9 +342,9 @@ Based on the confusion matrix, the Random Forest model produced a perfect traini
 
 The training score consistently remains at 1.0 across all sample size, while the validation score exhibits variation, reflecting the model's fluctuating generalisation performance. Additionally, the absence of a shaded region between the training and validation learning curves suggests a minimal generalisation gap. Although this may seem encouraging, it could also indicate that the validation performance plateaus prematurely, possibly due to limitations in sample diversity or insufficient complexity in unseen cases.
 
-## Model Testing
+## model testing
 
-### K-Nearest Neighbours
+### k-nearest neighbours
 
 | Metrices  | Value  |
 | --------- | ------ |
@@ -367,7 +367,7 @@ With the testing result closely matching the training result, this suggests that
 
 Overall, considering the classification metrics, confusion matrix, and AUC-ROC analysis, the model demonstrates strong performance and appears to be a suitable candidate for addressing the classification task.
 
-### Logistic Regression
+### logistic regression
 
 | Metrices  | Value  |
 | --------- | ------ |
@@ -386,7 +386,7 @@ In the ROC AUC analysis, the model shows strong capability in distinguishing bet
 
 Overall, based on the classification metrics, confusion matrix, and ROC AUC curve, the model appears to generalize well without significant overfitting, making it a strong candidate for addressing this classification problem
 
-### Random Forest
+### random forest
 
 | Metrices  | Value  |
 | --------- | ------ |
@@ -407,11 +407,11 @@ The ROC AUC curve demonstrates nearly perfect discrimination between the risk le
 
 Overall, the model shows strong generalisation and does not exhibit signs of overfitting, making it a promising candidate for addressing this classification task
 
-## Model Fine-Tuning
+## model fine-tuning
 
 > `GridSearch` is used for fine-tuning the model.
 
-### K-Nearest Neighbours
+### k-nearest neighbours
 
 Two key hyperparameters—`n_neighbors` and the `distance` metric—are considered during model fine-tuning. Based on the results, the optimal KNN model employs the Manhattan distance metric and considers eight nearest neighbors for prediction.
 
@@ -434,7 +434,7 @@ According to the fine-tuned model, most misclassifications still occur within th
 
 Overall, the performance of the fine-tuned model improved, albeit marginally. The changes in classification accuracy and AUC suggest better calibration but indicate that further gains may require additional tuning or richer feature engineering.
 
-### Logistic Regression
+### logistic regression
 
 During the fine-tuning stage, five key hyperparameters were considered for optimizing the logistic regression model:
 
@@ -495,7 +495,7 @@ However, despite tuning, this configuration underperforms compared to the model 
 
 The model exhibits the greatest difficulty in distinguishing between the low and medium cardiovascular risk categories. This is reflected in the ROC AUC curve, which indicates that the model struggles more with predicting medium risk compared to low or high risk classifications.
 
-### Random Forest
+### random forest
 
 The fine-tuning process involved evaluating 576 unique parameter combinations through 5-fold cross-validation, resulting in a total of 2,880 individual model fits.
 
@@ -526,7 +526,7 @@ The fine-tuned confusion matrix remains identical to the original testing confus
 
 These results reflect a high level of reliability and generalisation, with the fine-tuned model maintaining strong predictive power across all categories.
 
-# Results and Findings
+# results and findings
 
 Using the fine-tuned version of the each model,
 
@@ -543,7 +543,7 @@ According to the confusion matrices, Random Forest makes the fewest misclassific
 
 This trend can likely be attributed to the imbalanced distribution of risk levels in the dataset, where the high-risk category dominates, potentially leading to reduced performance on the minority classes. This imbalance may also explain why the `liblinear` solver, known to be more sensitive to class distribution, performs poorly in comparison.
 
-## Feature Importance
+## feature importance
 
 According to random forest,
 
@@ -574,37 +574,37 @@ The prominence of BMI may reflect its strong correlation with cardiovascular out
 
 %% # Discussion and Conclusion
 
-## Strength and Weakness
+## strength and weakness
 
-### K-Nearest Neighbours
+### k-nearest neighbours
 
-#### Strengths
+#### strengths
 
 It is a simple model that is easy to implement and understand. No assumption is made about the distribution of the data, making it useful for data that does not follow standard distributions.
 
-#### Weakness
+#### weakness
 
 K-nn can be affected by the dimensionality of data, particularly, datasets with a lot of features. As the number of features grow, the volume of the space grows, causing the available data points to be farther apart from each other. This makes it difficult to find meaningful nearest neighbours, as there may be fewer neighbouring points within a given distance. Furthermore, as the number of dimensions increases, the distance between any two points tends to become more uniform due to the diminishing influence of any single dimension.
 
-### Logistic Regression
+### logistic regression
 
-#### Strengths
+#### strengths
 
 Logistic regression is a powerful and easy implement model that uses probabilistic interpretation of classification. It works well with linearly separable data and can handle
 multiple class through the methods such as multinomial or one-versus-rest (OVA) regression. At the same time, it has `L1` and `L2` techniques to be regularized to address overfitting issue.
 
-#### Weakness
+#### weakness
 
 However, logistic regression has a few main limitations. It assumes a linear relationship between the features and the outcomes. This means that it might not fit real- world
 data that comes with more complex pattern. Moreover, it is not suitable for predicting continuous values and classify non-linearly separable data.
 
-### Random Forest
+### random forest
 
-#### Strengths
+#### strengths
 
 Random Forest classification model can be an effective choice for analysing and predicting results especially for a dataset with less than 2.1k rows and 17 features. This method utilizes an ensemble of decision trees to make predictions based on various feature combinations, significantly reducing the risk of overfitting. One of the main strengths of it is ability to evaluate feature importance, which helps determine which features have most significant impact on predictions.
 
-#### Weakness
+#### weakness
 
 Random Forest model’s complexity can result in longer computation times, particularly as the size of the dataset or the number of tress increase. This may be a limitation when working with larger or more computationally demanding task. %%
 
@@ -621,4 +621,3 @@ Random Forest model’s complexity can result in longer computation times, parti
 [^6]: [Associations of Public Transportation Use With Cardiometabolic Health: A Systematic Review and Meta-Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC6438807/)
 
 [^7]: [Why junk food diets may raise heart disease risk](https://www.health.harvard.edu/heart-health/why-junk-food-diets-may-raise-heart-disease-risk)
-
