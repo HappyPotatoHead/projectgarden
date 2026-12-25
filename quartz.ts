@@ -10,5 +10,7 @@ ExternalPlugin.Explorer({
 })
 
 const config = await loadQuartzConfig()
+const layout = await loadQuartzLayout()
+
 export default config
-export const layout = await loadQuartzLayout()
+export { layout }

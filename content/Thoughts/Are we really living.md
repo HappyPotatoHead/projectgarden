@@ -2,12 +2,11 @@
 id: Are we really living
 aliases: []
 tags: []
-title: who are we living for?
+title: life is meant to be felt
 ---
 
-> [!quote]
-> There is no prize to perfection
-> only an end to pursuit
+> [!quote] Viktor Frankl
+> It did not matter what we expected from life, but rather what life expected from us
 
 # [Ottilie](https://youtube.com/@ottiiie)
 

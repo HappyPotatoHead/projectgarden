@@ -9,11 +9,12 @@ tags:
 created: 18 June 2025
 draft: false
 title: Offline Signature Verification
+demo: <a href="https://sct-signature-demo.streamlit.app/" target="_blank" rel="noopener noreferrer"> demo site </a>
 ---
 
 <div class="page-links">
-    <a href="https://sct-signature-demo.streamlit.app/" target="_blank" rel="noopener noreferrer" style="color:#92BFDB"> demo site </a>
-    <a href = "https://github.com/HappyPotatoHead/signature-verification-sct-plus" target="_blank" rel="noopener noreferrer"style="color:#92BFDB"> source code </a>
+    <a href="https://sct-signature-demo.streamlit.app/" target="_blank" rel="noopener noreferrer"> demo site </a>
+    <a href = "https://github.com/HappyPotatoHead/signature-verification-sct-plus" target="_blank" rel="noopener noreferrer"> source code </a>
 </div>
 
 > [!Update] Update - 07/07/2026
@@ -657,7 +658,7 @@ Check it out here! [Demo site](https://sct-signature-demo.streamlit.app/)
     - It's deployed to [streamlit](https://sct-signature-demo.streamlit.app/)
 3. ~~Try different datasets~~
     - ~~I'm making my own test dataset~~
-        - I made the dataset! Look at []
+        - I made the dataset! Look at [](<>)
 
 [^1]: [EfficientNetV2](https://arxiv.org/abs/2104.00298)
 

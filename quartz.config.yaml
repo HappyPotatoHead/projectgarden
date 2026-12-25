@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-    pageTitle: 🎄
+    pageTitle: some days
     pageTitleSuffix: ""
     enableSPA: true
     enablePopovers: true
@@ -86,6 +86,7 @@ plugins:
           enableYouTubeEmbed: true
           enableVideoEmbed: true
           enableCheckbox: true
+          blockWrappers: false
       order: 30
     - source: github:quartz-community/github-flavored-markdown
       enabled: true
@@ -164,7 +165,7 @@ plugins:
           priority: 10
           condition: not-index
     - source: github:quartz-community/search
-      enabled: true
+      enabled: false
       layout:
           position: left
           priority: 20
@@ -187,7 +188,6 @@ plugins:
       layout:
           position: beforeBody
           priority: 20
-          condition: not-index
     - source: github:quartz-community/tag-list
       enabled: true
       layout:
@@ -197,15 +197,18 @@ plugins:
       enabled: true
       layout:
           position: left
-          priority: 10
+          priority: 15
+          group: page-title-row
+          groupOptions:
+              grow: true
     - source: github:quartz-community/darkmode
       enabled: true
       layout:
           position: left
-          priority: 30
-          group: toolbar
+          priority: 15
+          group: page-title-row
     - source: github:quartz-community/reader-mode
-      enabled: true
+      enabled: false
       layout:
           position: left
           priority: 35
@@ -260,6 +263,7 @@ plugins:
           position: beforeBody
           priority: 15
           display: all
+          condition: not-index
     # - source:
     #     name: quartz-themes
     #     repo: github:saberzero1/quartz-themes
@@ -294,11 +298,23 @@ plugins:
 
 layout:
     groups:
-        toolbar:
-            priority: 35
+        # toolbar:
+        #     priority: 35
+        #     direction: row
+        #     gap: 0.5rem
+        page-title-row:
+            priority: 10
             direction: row
             gap: 0.5rem
     byPageType:
+        index:
+            positions:
+                right: []
+            exclude:
+                - content-meta
+                - tag-list
+                - graph
+                - backlinks
         "404":
             positions:
                 beforeBody: []
@@ -306,8 +322,8 @@ layout:
                 right: []
         content: {}
         folder:
-            exclude:
-                - reader-mode
+            # exclude:
+            #     - reader-mode
             positions:
                 right: []
         tag:

@@ -6,11 +6,11 @@ draft: false
 title: imposter syndrome
 ---
 
-I feel like that imposter syndrome isn't talked about enough, despite its prevalence and the damage it can cause.
+Well, I'm not qualified anyway
 
-> Many people don't talk about it precisely because of its nature. _such irony!_
+# a collection of things
 
-# [LifeOfRiza](https://www.youtube.com/@LifeOfRiza)
+## [LifeOfRiza](https://www.youtube.com/@LifeOfRiza)
 
 <div class = "video-wrapper">
     <iframe 
@@ -23,8 +23,6 @@ I feel like that imposter syndrome isn't talked about enough, despite its preval
     </iframe>
 </div>
 
----
-
 <div class = "video-wrapper">
     <iframe 
         src="https://www.youtube.com/embed/c_G23FZEB-c"
@@ -36,7 +34,9 @@ I feel like that imposter syndrome isn't talked about enough, despite its preval
     </iframe>
 </div>
 
-# [HealthyGamerGG](https://www.youtube.com/@HealthyGamerGG)
+---
+
+## [HealthyGamerGG](https://www.youtube.com/@HealthyGamerGG)
 
 <div class = "video-wrapper">
     <iframe 
@@ -49,8 +49,6 @@ I feel like that imposter syndrome isn't talked about enough, despite its preval
     </iframe>
 </div>
 
----
-
 <div class = "video-wrapper">
     <iframe 
         src="https://www.youtube.com/embed/tcXCnYs6s_U" 
@@ -61,8 +59,6 @@ I feel like that imposter syndrome isn't talked about enough, despite its preval
         allowfullscreen>
     </iframe>
 </div>
-
----
 
 <div class = "video-wrapper">
     <iframe 
