@@ -247,7 +247,7 @@ body[data-slug="index"] hr {
     .center {
         position: relative;
 
-        p:first-of-type {
+        article p:first-of-type {
             margin-top: 0;
             padding-top: 0.5rem;
         }
@@ -258,7 +258,7 @@ body[data-slug="index"] hr {
     }
 
     .page-header {
-        padding: 0 0.5rem;
+        padding: 0.5rem 0.5rem;
     }
 
     article,
