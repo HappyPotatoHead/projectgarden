@@ -175,6 +175,12 @@
       "commit": "29d14ce736e9ba09a322fc6179cd532d9c14b2ae",
       "installedAt": "2026-12-05T06:19:28.081Z"
     },
+    "quartz5-carousel": {
+      "source": "github:HappyPotatoHead/quartz5-carousel",
+      "resolved": "https://github.com/HappyPotatoHead/quartz5-carousel.git",
+      "commit": "31391aa32624ec742eb914ff8da495a15d71918b",
+      "installedAt": "2026-12-26T06:27:08.224Z"
+    },
     "quartz5-clickable-images": {
       "source": "github:HappyPotatoHead/quartz5-clickable-images",
       "resolved": "https://github.com/HappyPotatoHead/quartz5-clickable-images.git",
@@ -184,8 +190,8 @@
     "quartz5-drawer": {
       "source": "github:HappyPotatoHead/quartz5-drawer",
       "resolved": "https://github.com/HappyPotatoHead/quartz5-drawer.git",
-      "commit": "c98196702dca66149db6ae8681bf4117c01da44c",
-      "installedAt": "2026-09-04T10:15:45.971Z"
+      "commit": "c84cefd125a95bb491ae27f262f42a678519f175",
+      "installedAt": "2026-12-26T08:16:44.203Z"
     },
     "reader-mode": {
       "source": "github:quartz-community/reader-mode",

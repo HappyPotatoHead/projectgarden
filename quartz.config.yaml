@@ -295,6 +295,27 @@ plugins:
           priority: 50
           display: mobile-only
           condition: not-index
+    - source: github:HappyPotatoHead/quartz5-carousel
+      enabled: true
+      options:
+          images:
+              - src: "/images/meh.jpg"
+                title: "plushie"
+                description: "🐶"
+              - src: "/images/staring_into_sun.jpg"
+                title: "staring into the sun"
+                description: "kampar, perak"
+              - src: "/images/tommy_le_baker.jpg"
+                title: "bread"
+                description: "bread"
+              - src: "/images/convo.jpg"
+                title: "convo"
+                description: "this is the most aethestic"
+      order: 50
+      layout:
+          position: right
+          priority: 5
+          condition: is-index
 
 layout:
     groups:

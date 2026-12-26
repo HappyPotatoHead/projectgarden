@@ -29,8 +29,7 @@ This digital garden showcases my work, experiments, and ideas. This site is basi
 - [[Offline Signature Verification|offline signature verification]] - DL research, Deep metric learning, PyTorch
 - [[Cross-Dataset Generalisation|cross-dataset generalisation]] - DL research, data augmentation, cross-dataset generalisation, PyTorch
 - [mediadl](https://github.com/HappyPotatoHead/mediadl) - Streamline media archiving
-    - [audio-dl](https://github.com/HappyPotatoHead/audio-dl) is now a public archive
-- [[Cardiovascular Risk Analysis|cardiovascular risk analysis]] - ML pipeline, feature engineering, evaluation
+    - The successor of [audio-dl](https://github.com/HappyPotatoHead/audio-dl)
 
 ### small trails
 
@@ -57,6 +56,7 @@ This digital garden showcases my work, experiments, and ideas. This site is basi
 
 ### our little quirks
 
+- [[To live is to have loved|to live is to have loved]]
 - [[Imposter Syndrome|imposter syndrome]]
 - [[Are we really living|life is meant to be felt]]
 
