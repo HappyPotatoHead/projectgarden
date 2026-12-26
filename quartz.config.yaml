@@ -310,12 +310,13 @@ plugins:
                 description: "bread"
               - src: "/images/convo.jpg"
                 title: "convo"
-                description: "this is the most aethestic"
+                description: "aethestic"
       order: 50
       layout:
           position: right
           priority: 5
           condition: is-index
+          display: all
 
 layout:
     groups:

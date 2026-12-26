@@ -270,6 +270,25 @@ body[data-slug="index"] hr {
         grid-template-columns: 1fr;
         padding: 1rem 1rem 0;
     }
+
+    body[data-slug="index"] .right.sidebar {
+        background-color: var(--light);
+        height: 25rem;
+    }
+
+    body[data-slug="index"] .carousel {
+        padding: 0.5rem 1rem;
+
+        .carousel-previous,
+        .carousel-next {
+            opacity: 0;
+        }
+
+        .carousel-image img {
+            object-fit: contain;
+
+        }
+    }
 }
 
 
@@ -279,13 +298,18 @@ body[data-slug="index"] hr {
         width: 100%;
     }
 
-    .right.sidebar,
-    body[data-slug="index"] .right.sidebar::after,
-    body[data-slug="index"] .right.sidebar::before,
-    body[data-slug=""] .right.sidebar::after,
-    body[data-slug=""] .right.sidebar::before {
+    /* Hide the right sidebar everywhere except the index */
+    body:not([data-slug="index"]):not([data-slug=""]) .right.sidebar {
         display: none;
     }
+
+    // .right.sidebar,
+    // body[data-slug="index"] .right.sidebar::after,
+    // body[data-slug="index"] .right.sidebar::before,
+    // body[data-slug=""] .right.sidebar::after,
+    // body[data-slug=""] .right.sidebar::before {
+    //     // display: none;
+    // }
 }
 
 // dark and light overrides
@@ -334,12 +358,12 @@ body[data-slug="index"] hr {
         --bg: none;
     }
 
-    body[data-slug="index"] .right.sidebar::before,
-    body[data-slug=""] .right.sidebar::before {
-        box-shadow:
-            rgba(255, 255, 255, 0.06) 0px 10px 20px,
-            rgba(255, 255, 255, 0.14) 0px 6px 6px;
-    }
+    // body[data-slug="index"] .right.sidebar::before,
+    // body[data-slug=""] .right.sidebar::before {
+    //     box-shadow:
+    //         rgba(255, 255, 255, 0.06) 0px 10px 20px,
+    //         rgba(255, 255, 255, 0.14) 0px 6px 6px;
+    // }
 
     @media #{$desktop} {
 
