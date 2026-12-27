@@ -181,6 +181,10 @@ body[data-slug="index"] hr {
         padding: 6rem 1rem 1rem;
     }
 
+    .page-links {
+        margin-left: -1rem;
+    }
+
     .explorer {
         border: none;
     }
@@ -226,6 +230,10 @@ body[data-slug="index"] hr {
     #quartz-body {
         position: absolute;
         padding: 0;
+    }
+
+    .page-links {
+        margin-left: -0.5rem;
     }
 
     .page-title {

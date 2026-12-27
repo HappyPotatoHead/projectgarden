@@ -37,9 +37,9 @@ return result
 
 ```
 
-# examples
+## patterns
 
-## daily temperatures
+### daily temperatures
 
 Problem here: [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/description/)
 

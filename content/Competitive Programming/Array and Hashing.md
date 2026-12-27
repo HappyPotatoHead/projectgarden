@@ -18,7 +18,7 @@ title: Array and Hashing
 
 Anything that involves _repetition_, _keeping track_, _counts_, _copying_, generally requires hashmaps one way or another.
 
-# examples
+## patterns
 
 ### duplicates and frequencies
 
@@ -53,7 +53,7 @@ from collections import Counter
 hashmap = Counter(num)
 ```
 
-## clones
+### clones
 
 Generally, cloning uses hashmap where the key of the hashmap is the original node/data and the value is the clone.
 
@@ -72,7 +72,7 @@ return mapping[head]
 
 A _two pass_ version is also possible; you just have to populate the hashmap with nodes (both key and value) beforehand.
 
-## some other tips and tricks
+# some other tips and tricks
 
 The index of an array can also be used to solve a problem. Take this problem for example,
 

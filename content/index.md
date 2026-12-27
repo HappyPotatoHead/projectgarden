@@ -12,7 +12,7 @@ title: then you must live for more
 
 <!-- <img src="/images/meh.jpg" class="index-image" alt="Digital garden illustration"> -->
 
-<div style="font-size:1.50rem;font-weight:700">Welcome!</div>
+<!-- <div style="font-size:1.50rem;font-weight:700">Welcome!</div> -->
 <div class = "page-links" >
     <a href = "https://www.linkedin.com/in/jimmy-ding/" target="_blank" rel="noopener noreferrer"> linkedin </a>
     <a href = "https://github.com/HappyPotatoHead" target="_blank" rel="noopener noreferrer"> github </a>
@@ -21,7 +21,7 @@ title: then you must live for more
     <a href = "mailto:jimmydingjk@gmail.com" >gmail</a>
 </div>
 
-This digital garden showcases my work, experiments, and ideas. This site is basically my CV.
+Don't really know what to put here
 
 ### big trees
 

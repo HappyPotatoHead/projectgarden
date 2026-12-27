@@ -31,7 +31,9 @@ while left <= right:
          right = middle -1
 ```
 
-## narrowing search space
+## patterns
+
+### narrowing search space
 
 But, we can tweak this to serve one other purpose - the reduction of search space for other purposes
 
@@ -49,7 +51,7 @@ while left <= right:
 
 As the loop executes, iteration after iteration, the search space will become smaller. This is especially useful in 2D matrices
 
-## binary search on answer space
+### binary search on answer space
 
 One other mind-boggling form of binary search is _binary search on answer space_.
 

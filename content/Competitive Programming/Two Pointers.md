@@ -38,9 +38,9 @@ while left < right:
 
 > The condition to move the pointers is the tricky part
 
-# examples
+## patterns
 
-## valid palindrome
+### valid palindrome
 
 Problem here: [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
 
